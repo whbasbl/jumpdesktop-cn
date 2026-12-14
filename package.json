@@ -1,0 +1,31 @@
+{
+  "name": "jumpdesktop-cn",
+  "version": "1.0.0",
+  "description": "Zero-modification runtime Chinese localization plugin for Jump Desktop on Windows (daemon + Qt5 IAT hook injector + hot-reloadable JSON dictionary).",
+  "main": "index.js",
+  "scripts": {
+    "daemon": "node index.js",
+    "launch": "node index.js --launch",
+    "toggle": "node index.js --toggle",
+    "status": "node index.js --status",
+    "build": "powershell -ExecutionPolicy Bypass -File build.ps1",
+    "install:win": "powershell -ExecutionPolicy Bypass -File install.ps1",
+    "uninstall:win": "powershell -ExecutionPolicy Bypass -File uninstall.ps1"
+  },
+  "keywords": [
+    "jump-desktop",
+    "jumpdesktop",
+    "chinese",
+    "localization",
+    "i18n",
+    "qt5",
+    "iat-hook",
+    "windows"
+  ],
+  "author": "whbasbl",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/whbasbl/jumpdesktop-cn.git"
+  }
+}

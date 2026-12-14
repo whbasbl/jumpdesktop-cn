@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "logUntranslated": false,
+  "pollIntervalMs": 1200,
+  "jumpClientPath": ""
+}
